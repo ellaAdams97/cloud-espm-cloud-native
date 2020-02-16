@@ -21,6 +21,8 @@ import com.sap.cloud.security.xsuaa.token.TokenAuthenticationConverter;
 
 @Configuration
 @Profile("cloud")
+
+//This feature should not be active in production environment
 @EnableWebSecurity(debug = true)
 public class WebSecurityConfig  extends WebSecurityConfigurerAdapter {
 	@Autowired
